@@ -4,20 +4,78 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ORIN Construction | Company Profile — Doha, Qatar</title>
+  <meta name="description" content="ORIN Construction W.L.L. (CR 251318) — Construction and contracting across residential, infrastructure, and industrial sectors in Doha, Qatar." />
+  <meta name="theme-color" content="#1E2733" />
+
+  <!-- Browser Tab Favicon & Touch Icon (ORIN Construction Emblem) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 68'%3E%3Crect width='68' height='68' rx='14' fill='%231E2733'/%3E%3Cpath d='M34 11 A23 23 0 0 1 57 34' fill='none' stroke='%23FFFFFF' stroke-width='6.5'/%3E%3Cpath d='M57 34 A23 23 0 0 1 34 57' fill='none' stroke='%23F36F13' stroke-width='6.5'/%3E%3Cpath d='M34 57 A23 23 0 0 1 11 34' fill='none' stroke='%2394A3B8' stroke-width='6.5'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 68'%3E%3Crect width='68' height='68' rx='14' fill='%231E2733'/%3E%3Cpath d='M34 11 A23 23 0 0 1 57 34' fill='none' stroke='%23FFFFFF' stroke-width='6.5'/%3E%3Cpath d='M57 34 A23 23 0 0 1 34 57' fill='none' stroke='%23F36F13' stroke-width='6.5'/%3E%3Cpath d='M34 57 A23 23 0 0 1 11 34' fill='none' stroke='%2394A3B8' stroke-width='6.5'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph & Link Preview Cards (WhatsApp, LinkedIn, Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ORIN Construction" />
+  <meta property="og:title" content="ORIN Construction | Company Profile — Doha, Qatar" />
+  <meta property="og:description" content="Construction & contracting across residential, infrastructure, and industrial sectors — built on precision, structural integrity, and on-time delivery." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ORIN Construction | Company Profile — Doha, Qatar" />
+  <meta name="twitter:description" content="Construction & contracting across residential, infrastructure, and industrial sectors in Doha, Qatar (CR 251318)." />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Site Config & Brand Palette -->
-  <script src="js/config.js"></script>
-
   <!-- Google Fonts: Plus Jakarta Sans, Inter & Cairo (Arabic) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Custom Styles -->
-  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Exact ORIN Construction Brand Palette Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            orinNavy: '#1E2733',
+            orinMidSlate: '#364150',
+            orinSlate: '#535D6C',
+            orinOrange: '#F36F13',
+            orinSurface: '#F8F9FB',
+            orinBorder: '#E2E8F0',
+          },
+          fontFamily: {
+            sans: ['Inter', 'Cairo', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Cairo', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle architectural grid texture for Deep Navy sections */
+    .navy-arch-grid {
+      background-color: #1E2733;
+      background-size: 56px 56px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    }
+
+    /* RTL typography adjustment */
+    [dir="rtl"] body {
+      font-family: 'Cairo', 'Inter', sans-serif;
+    }
+
+    /* Smooth scroll reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
 </head>
 <body class="bg-white text-orinNavy antialiased selection:bg-orinOrange selection:text-white overflow-x-hidden">
 
@@ -26,20 +84,23 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
 
-        <!-- Exact ORIN Construction SVG Logo (Strictly LTR) -->
+        <!-- Exact ORIN Construction SVG Logo (Strictly LTR, Original Colors & Proportions) -->
         <a href="#home" dir="ltr" class="flex items-center shrink-0 focus:outline-none" aria-label="ORIN Construction Home">
           <svg class="h-11 w-auto" viewBox="0 0 235 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 3-Quadrant Ring: Top-Left (9 to 12) completely open -->
             <path d="M34 8 A26 26 0 0 1 60 34" stroke="#1E2733" stroke-width="6.5" stroke-linecap="butt" />
             <path d="M60 34 A26 26 0 0 1 34 60" stroke="#F36F13" stroke-width="6.5" stroke-linecap="butt" />
             <path d="M34 60 A26 26 0 0 1 8 34" stroke="#535D6C" stroke-width="6.5" stroke-linecap="butt" />
+            <!-- Wordmark -->
             <text x="76" y="34" fill="#1E2733" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="29" letter-spacing="1.8">ORIN</text>
             <text x="77" y="49" fill="#535D6C" font-family="'Inter', sans-serif" font-weight="400" font-size="9.5" letter-spacing="3.2">CONSTRUCTION</text>
+            <!-- Split Underline: Left #535D6C, 2px gap, Right #F36F13 -->
             <rect x="77" y="55" width="90" height="2" fill="#535D6C" />
             <rect x="169" y="55" width="52" height="2" fill="#F36F13" />
           </svg>
         </a>
 
-        <!-- Desktop Navigation Links -->
+        <!-- Center Desktop Links -->
         <nav class="hidden lg:flex items-center gap-7">
           <a href="#about" class="text-sm font-medium text-orinNavy/80 hover:text-orinOrange transition-colors" data-i18n="navAbout">About</a>
           <a href="#vision-mission" class="text-sm font-medium text-orinNavy/80 hover:text-orinOrange transition-colors" data-i18n="navVision">Vision &amp; Mission</a>
@@ -49,7 +110,7 @@
           <a href="#credentials" class="text-sm font-medium text-orinNavy/80 hover:text-orinOrange transition-colors" data-i18n="navCredentials">Credentials</a>
         </nav>
 
-        <!-- Desktop Actions -->
+        <!-- Right Actions: EN/AR Toggle & Orange CTA -->
         <div class="hidden lg:flex items-center gap-3">
           <button type="button" onclick="toggleLanguage()" class="px-3.5 py-2 rounded-lg border border-orinBorder text-xs font-semibold text-orinNavy hover:border-orinOrange hover:text-orinOrange transition-colors flex items-center gap-1.5" aria-label="Toggle Language">
             <svg class="w-4 h-4 text-orinOrange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
@@ -86,14 +147,16 @@
     </div>
   </header>
 
-  <!-- 2) Hero / Cover Section -->
+  <!-- 2) Hero / Cover Section (Faithful Recreation of Page 1 Cover) -->
   <section id="home" class="navy-arch-grid pt-20 min-h-[90vh] flex items-center justify-center text-white relative overflow-hidden">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center relative z-10">
 
+      <!-- Spaced Orange Kicker -->
       <p class="text-xs sm:text-sm font-bold tracking-[0.38em] uppercase text-orinOrange mb-7" data-i18n="heroKicker">
         COMPANY PROFILE
       </p>
 
+      <!-- Centered White Rounded Card housing the Exact ORIN Construction Logo -->
       <div dir="ltr" class="inline-flex items-center justify-center bg-white rounded-xl px-8 sm:px-14 py-7 sm:py-10 shadow-2xl shadow-black/30 mb-10 border border-white/10">
         <svg class="w-60 sm:w-80 h-auto" viewBox="0 0 235 68" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M34 8 A26 26 0 0 1 60 34" stroke="#1E2733" stroke-width="6.5" stroke-linecap="butt" />
@@ -106,10 +169,12 @@
         </svg>
       </div>
 
+      <!-- Exact Profile Cover Lead Text -->
       <p class="text-base sm:text-lg md:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed font-normal mb-11" data-i18n="heroLead">
         Construction &amp; contracting across residential, infrastructure, and industrial sectors — built on precision, structural integrity, and on-time delivery.
       </p>
 
+      <!-- Hero CTA Buttons -->
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
         <a href="#projects" class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-orinOrange hover:bg-orange-600 text-white font-semibold text-sm tracking-wide transition-all shadow-lg shadow-orinOrange/25" data-i18n="heroBtnServices">
           Explore Our Projects
@@ -122,11 +187,14 @@
     </div>
   </section>
 
-  <!-- 3) Who We Are & What We Do -->
+  <!-- 3) Who We Are & What We Do Section (Faithful to Page 2) -->
   <section id="about" class="py-20 lg:py-24 bg-white border-b border-orinBorder">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
+      <!-- Top Row: About Text (Left) + 3 Signature Orange-Bar Stats (Right) -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start mb-20 reveal">
+
+        <!-- Left Column -->
         <div class="lg:col-span-7">
           <span class="block text-xs font-bold tracking-[0.26em] uppercase text-orinOrange mb-3" data-i18n="whoWeAreKicker">WHO WE ARE</span>
           <h2 class="font-display font-bold text-3xl sm:text-4xl text-orinNavy mb-7" data-i18n="aboutHeading">
@@ -142,6 +210,7 @@
           </div>
         </div>
 
+        <!-- Right Column: 3 Signature Stacked Stats with 4px Vertical #F36F13 Bar -->
         <div class="lg:col-span-5 lg:ps-10 lg:pt-10 space-y-8">
           <div class="border-s-4 border-orinOrange ps-5 py-1">
             <div class="font-display font-bold text-3xl text-orinNavy leading-none">2026</div>
@@ -158,11 +227,13 @@
         </div>
       </div>
 
+      <!-- Bottom Row: WHAT WE DO / Our Services (3 Stepped Tonal Cards) -->
       <div id="services-overview" class="pt-4 reveal">
         <span class="block text-xs font-bold tracking-[0.26em] uppercase text-orinOrange mb-2" data-i18n="whatWeDoKicker">WHAT WE DO</span>
         <h3 class="font-display font-bold text-2xl sm:text-3xl text-orinNavy mb-8" data-i18n="ourServicesHeading">Our Services</h3>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- Card 01: #1E2733 -->
           <button type="button" onclick="jumpToService('service01')" class="group text-start bg-orinNavy hover:brightness-110 transition-all p-7 sm:p-8 min-h-[155px] flex flex-col justify-between rounded-sm shadow-sm">
             <div class="flex items-center justify-between w-full">
               <span class="font-display font-bold text-2xl text-orinOrange">01</span>
@@ -171,6 +242,7 @@
             <span class="font-display font-bold text-lg text-white mt-8 block" data-i18n="cardService01">Residential &amp; Fit-Out</span>
           </button>
 
+          <!-- Card 02: #364150 -->
           <button type="button" onclick="jumpToService('service02')" class="group text-start bg-orinMidSlate hover:brightness-110 transition-all p-7 sm:p-8 min-h-[155px] flex flex-col justify-between rounded-sm shadow-sm">
             <div class="flex items-center justify-between w-full">
               <span class="font-display font-bold text-2xl text-orinOrange">02</span>
@@ -179,6 +251,7 @@
             <span class="font-display font-bold text-lg text-white mt-8 block" data-i18n="cardService02">Infrastructure</span>
           </button>
 
+          <!-- Card 03: #535D6C -->
           <button type="button" onclick="jumpToService('service03')" class="group text-start bg-orinSlate hover:brightness-110 transition-all p-7 sm:p-8 min-h-[155px] flex flex-col justify-between rounded-sm shadow-sm">
             <div class="flex items-center justify-between w-full">
               <span class="font-display font-bold text-2xl text-orinOrange">03</span>
@@ -192,13 +265,14 @@
     </div>
   </section>
 
-  <!-- 4) Vision & Mission -->
+  <!-- 4) Vision & Mission Section (Faithful to Page 3) -->
   <section id="vision-mission" class="py-20 lg:py-24 bg-white border-b border-orinBorder">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
       <span class="block text-xs font-bold tracking-[0.26em] uppercase text-orinOrange mb-3" data-i18n="purposeKicker">OUR PURPOSE</span>
       <h2 class="font-display font-bold text-3xl sm:text-4xl text-orinNavy mb-10" data-i18n="visionMissionHeading">Vision &amp; Mission</h2>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Left Block: VISION (#1E2733) -->
         <div class="bg-orinNavy text-white p-9 sm:p-12 rounded-sm flex flex-col justify-start min-h-[290px]">
           <span class="block text-xs font-bold tracking-[0.28em] uppercase text-orinOrange mb-6" data-i18n="visionKicker">VISION</span>
           <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal" data-i18n="visionText">
@@ -206,6 +280,7 @@
           </p>
         </div>
 
+        <!-- Right Block: MISSION (#535D6C) -->
         <div class="bg-orinSlate text-white p-9 sm:p-12 rounded-sm flex flex-col justify-start min-h-[290px]">
           <span class="block text-xs font-bold tracking-[0.28em] uppercase text-orinOrange mb-6" data-i18n="missionKicker">MISSION</span>
           <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal" data-i18n="missionText">
@@ -216,16 +291,18 @@
     </div>
   </section>
 
-  <!-- 5) Services & Executed Works Gallery -->
+  <!-- 5) Detailed Services & Project Gallery (Faithful to Pages 4–8) -->
   <section id="projects" class="py-20 lg:py-24 bg-orinSurface border-b border-orinBorder">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
+      <!-- Section Header + Filter Tabs -->
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
         <div>
           <span class="block text-xs font-bold tracking-[0.26em] uppercase text-orinOrange mb-2" data-i18n="galleryKicker">PROJECT SHOWCASE</span>
           <h2 class="font-display font-bold text-3xl sm:text-4xl text-orinNavy" data-i18n="galleryHeading">Services &amp; Executed Works</h2>
         </div>
 
+        <!-- Interactive Category Filter Tabs -->
         <div class="flex flex-wrap gap-2" id="filterTabs">
           <button type="button" onclick="setFilter('all')" data-filter="all" class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-orinOrange text-white shadow-sm" data-i18n="tabAll">All Services</button>
           <button type="button" onclick="setFilter('service01')" data-filter="service01" class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-orinNavy border border-orinBorder hover:border-orinNavy" data-i18n="tabRes">01 Residential &amp; Fit-Out</button>
@@ -234,19 +311,21 @@
         </div>
       </div>
 
-      <!-- Populated dynamically by js/app.js using js/projects-data.js -->
-      <div id="servicesGalleryContainer" class="space-y-16"></div>
+      <!-- Dynamic Service Blocks & Photo Grids -->
+      <div id="servicesGalleryContainer" class="space-y-16">
+        <!-- Populated dynamically via JavaScript -->
+      </div>
 
     </div>
   </section>
 
-  <!-- 6) Contact, Footer & Official Credentials Icons -->
+  <!-- 6) Contact & Footer Section (Faithful to Page 11 + Free Direct Email Delivery) -->
   <section id="contact" class="navy-arch-grid text-white pt-20 lg:pt-24 pb-14">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start pb-16 border-b border-white/10">
 
-        <!-- Direct Contact Cards -->
+        <!-- Left Column: Heading & Direct Contact Cards -->
         <div class="lg:col-span-5">
           <span class="block text-xs font-bold tracking-[0.28em] uppercase text-orinOrange mb-3" data-i18n="contactKicker">GET IN TOUCH</span>
           <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mb-5" data-i18n="contactHeading">
@@ -257,6 +336,7 @@
           </p>
 
           <div class="space-y-4">
+            <!-- Phone + WhatsApp Card -->
             <div class="bg-white/5 border border-white/10 rounded-xl p-5">
               <div class="text-xs font-bold tracking-wider uppercase text-orinOrange mb-2" data-i18n="contactPhoneLabel">Phone &amp; WhatsApp</div>
               <div class="flex flex-wrap items-center justify-between gap-3">
@@ -270,6 +350,7 @@
               </div>
             </div>
 
+            <!-- Email Card with Copy Button -->
             <div class="bg-white/5 border border-white/10 rounded-xl p-5">
               <div class="text-xs font-bold tracking-wider uppercase text-orinOrange mb-2" data-i18n="contactEmailLabel">Official Email</div>
               <div class="flex flex-wrap items-center justify-between gap-3">
@@ -282,6 +363,7 @@
               </div>
             </div>
 
+            <!-- Location Card -->
             <div class="bg-white/5 border border-white/10 rounded-xl p-5">
               <div class="text-xs font-bold tracking-wider uppercase text-orinOrange mb-1" data-i18n="contactLocLabel">Headquarters</div>
               <div class="font-semibold text-base text-white" data-i18n="contactLocVal">Doha, State of Qatar | CR 251318</div>
@@ -290,13 +372,14 @@
           </div>
         </div>
 
-        <!-- Quote Inquiry Form -->
+        <!-- Right Column: Clean White Interactive Quote Form (Direct Email via FormSubmit.co) -->
         <div class="lg:col-span-7">
           <div class="bg-white text-orinNavy rounded-2xl p-7 sm:p-10 shadow-2xl">
             <h3 class="font-display font-bold text-2xl text-orinNavy mb-2" data-i18n="formHeading">Request a Quote / Project Inquiry</h3>
             <p class="text-sm text-orinSlate mb-7" data-i18n="formSub">Fill in your project details below — your request is emailed directly to our engineering team.</p>
 
             <form id="quoteForm" onsubmit="handleFormSubmit(event)" class="space-y-5">
+              <!-- Hidden Anti-Spam Honeypot -->
               <input type="text" id="qHoney" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -340,6 +423,7 @@
                 <span id="submitBtnText" data-i18n="btnSubmit">Submit Inquiry</span>
               </button>
 
+              <!-- Form Submission Feedback Box -->
               <div id="formSuccess" class="hidden rounded-xl bg-emerald-50 border border-emerald-200 p-5 text-emerald-950">
                 <div id="successHeadingEl" class="font-display font-bold text-sm mb-1.5" data-i18n="successHeading">
                   Thank you! Your inquiry has been emailed to ORIN Construction.
@@ -360,7 +444,7 @@
 
       </div>
 
-      <!-- Footer Brand Bar & Official Credentials Icons -->
+      <!-- Footer Bottom Bar with Exact White Logo Card & Official Credential Icons -->
       <div class="pt-10 space-y-8">
         <div class="flex flex-col md:flex-row items-center justify-between gap-6">
           <div dir="ltr" class="bg-white rounded-lg px-4 py-2.5 inline-flex items-center shadow-sm">
@@ -380,7 +464,7 @@
           </p>
         </div>
 
-        <!-- Official Credentials Section (Last Section of the Website) -->
+        <!-- Last Section of the Website: Official Credentials Icons (Commercial Registration & Establishment Card) -->
         <div id="credentials" class="pt-8 border-t border-white/10">
           <div class="text-center mb-5">
             <span class="block text-[11px] font-bold tracking-[0.28em] uppercase text-orinOrange mb-1" data-i18n="credKicker">CREDENTIALS</span>
@@ -388,6 +472,7 @@
           </div>
 
           <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <!-- Commercial Registration Icon Button -->
             <button type="button" onclick="openDocLightbox('cr')" class="group w-full sm:w-auto min-w-[270px] flex items-center gap-3.5 px-5 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 hover:border-orinOrange transition-all text-start shadow-sm">
               <span class="w-11 h-11 rounded-lg bg-orinOrange/15 border border-orinOrange/30 group-hover:bg-orinOrange text-orinOrange group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -400,6 +485,7 @@
               </span>
             </button>
 
+            <!-- Establishment Card Icon Button -->
             <button type="button" onclick="openDocLightbox('est')" class="group w-full sm:w-auto min-w-[270px] flex items-center gap-3.5 px-5 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 hover:border-orinOrange transition-all text-start shadow-sm">
               <span class="w-11 h-11 rounded-lg bg-orinOrange/15 border border-orinOrange/30 group-hover:bg-orinOrange text-orinOrange group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -418,17 +504,18 @@
     </div>
   </section>
 
-  <!-- Floating Toast Notification -->
+  <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-6 end-6 z-50 hidden bg-orinNavy text-white border border-orinOrange px-5 py-3 rounded-xl shadow-xl text-sm font-semibold flex items-center gap-2.5 max-w-sm">
     <span class="w-2.5 h-2.5 rounded-full bg-orinOrange shrink-0"></span>
     <span id="toastText">Notification</span>
   </div>
 
-  <!-- Lightbox Modal for Projects & Official Documents -->
+  <!-- Lightbox Modal for Project Gallery & Official Documents -->
   <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-orinNavy/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightboxBackdrop(event)">
     <div id="lbDialog" class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-orinBorder max-h-[92vh] flex flex-col">
       <div id="lbMediaContainer" class="relative bg-orinNavy aspect-[16/10] max-h-[65vh] w-full overflow-auto flex items-center justify-center">
         <img id="lbImage" src="" alt="" class="w-full h-full object-contain bg-orinNavy" />
+        <!-- Structured Official Document Fallback (Shown only if document image file is not yet placed in /images) -->
         <div id="lbDocFallback" class="hidden w-full p-6 sm:p-8 bg-orinSurface text-orinNavy"></div>
         <button type="button" onclick="closeLightbox()" class="absolute top-3 end-3 w-10 h-10 rounded-full bg-orinNavy/85 hover:bg-orinOrange text-white font-bold flex items-center justify-center transition-colors shadow z-10" aria-label="Close">✕</button>
       </div>
@@ -448,9 +535,845 @@
     </div>
   </div>
 
-  <!-- Modular JavaScript Files (Order Matters) -->
-  <script src="js/translations.js"></script>
-  <script src="js/projects-data.js"></script>
-  <script src="js/app.js"></script>
+  <!-- Application Script: Gallery, Lightbox, Bilingual Toggle & Direct Email Form -->
+  <script>
+    const COMPANY_EMAIL = 'Orin.Construction.Qa@gmail.com';
+    const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${COMPANY_EMAIL}`;
+
+    let currentLang = 'en';
+    let activeFilter = 'all';
+    let selectedProjectService = '';
+    let toastTimer = null;
+
+    const credentialDocs = {
+      cr: 'images/commercial-registration.jpg',
+      est: 'images/establishment-card.jpg'
+    };
+
+    function getFallbackImg(label) {
+      return `https://placehold.co/800x500/1E2733/F36F13?text=${encodeURIComponent(label)}`;
+    }
+
+    const serviceGroups = [
+      {
+        id: 'residential',
+        serviceGroup: 'service01',
+        serviceOption: 'Residential & Fit-Out',
+        kickerEn: 'SERVICE 01',
+        kickerAr: 'الخدمة 01',
+        titleEn: 'Residential & Fit-Out',
+        titleAr: 'المشاريع السكنية والتشطيبات الداخلية',
+        descEn: 'Spaces finished to live in, not just to hand over. From structural handover to move-in ready, we deliver residential interiors and villa fit-outs with precision finishing, custom joinery, and design-led detailing throughout.',
+        descAr: 'مساحات مشطبة لتُعاش براحة، وليس لمجرد التسليم. من مرحلة الهيكل الخرساني وحتى الجاهزية الكاملة للسكن، نقدم تشطيبات داخلية للفلل بدقة عالية وأعمال نجارة وتفاصيل تصميمية متكاملة.',
+        projects: [
+          {
+            img: 'images/residential-1.jpg',
+            titleEn: 'Villa Majlis & Dining Area Fit-Out',
+            titleAr: 'تشطيب مجلس وصالة طعام فيلا',
+            descEn: 'Turnkey dining and lounge finishing with concealed warm LED cove lighting, fluted wall cladding, and porcelain wood-tone flooring.',
+            descAr: 'تشطيب متكامل لمجلس وصالة طعام بإضاءة مخفية دافئة وتجاليد جدارية وأرضيات عالية الدقة.'
+          },
+          {
+            img: 'images/residential-2.jpg',
+            titleEn: 'Gypsum Ceiling & Chandelier Detailing',
+            titleAr: 'أسقف جبسية وتفاصيل الثريات',
+            descEn: 'Multi-level recessed gypsum ceiling with crown molding, balanced spotlights, and crystal chandelier structural support.',
+            descAr: 'أسقف جبسية متعددة المستويات مع كرانيش وإضاءة سبوت لايت متوازنة وتأسيس للثريات.'
+          },
+          {
+            img: 'images/residential-3.jpg',
+            titleEn: 'Feature Media Wall & Fluted Cladding',
+            titleAr: 'جدار تلفاز وتجاليد خشبية',
+            descEn: 'Custom floating TV console, dark metal vertical trims, decorative wall sconces, and integrated fluted panel detailing.',
+            descAr: 'وحدة تلفاز معلقة وفواصل معدنية داكنة وإضاءة جدارية مع تجاليد شرائح متناسقة.'
+          },
+          {
+            img: 'images/residential-4.jpg',
+            titleEn: 'Custom Joinery & Accent Mirror Wall',
+            titleAr: 'نجارة مخصصة وجدار مرآة ديكورية',
+            descEn: 'Extended floating cabinetry, fluted pillar detailing, and full-height bronze mirror accents for seamless residential flow.',
+            descAr: 'خزائن معلقة ممتدة وعمود ديكوري مضلع ومرآة بارتفاع كامل بتشطيب متقن.'
+          },
+          {
+            img: 'images/residential-5.jpg',
+            titleEn: 'Contemporary Majlis & Custom Cabinetry',
+            titleAr: 'مجلس عصري وخزائن جدارية مخصصة',
+            descEn: 'Complete interior execution including perimeter cove lighting, full-height matte cabinetry, and wall-mounted ambient fixtures.',
+            descAr: 'تنفيذ داخلي متكامل يشمل الإضاءة المخفية المحيطية والخزائن الكاملة والإضاءة الجدارية.'
+          },
+          {
+            img: 'images/residential-6.jpg',
+            titleEn: 'Classical Gypsum Niches & Pilasters',
+            titleAr: 'تجاويف وأعمدة جبسية كلاسيكية',
+            descEn: 'Symmetrical backlit gypsum display niches framed by fluted pilasters and classical cornice molding.',
+            descAr: 'تجاويف عرض جبسية متماثلة بإضاءة داخلية تحيط بها أعمدة مضلعة وكرانيش كلاسيكية.'
+          }
+        ]
+      },
+      {
+        id: 'facade',
+        serviceGroup: 'service01',
+        serviceOption: 'Facades',
+        kickerEn: 'SERVICE 01 (CONTINUED)',
+        kickerAr: 'الخدمة 01 (تابع)',
+        titleEn: 'Facade',
+        titleAr: 'الواجهات المعمارية',
+        descEn: 'Structural stonework and column detailing through to finished, fully lit classical facades — full-scope execution from build to final lighting.',
+        descAr: 'أعمال الحجر الإنشائي وتفاصيل الأعمدة وصولاً إلى واجهات كلاسيكية مكتملة ومضاءة بالكامل — تنفيذ شامل من البناء حتى الإضاءة النهائية.',
+        projects: [
+          {
+            img: 'images/facade-1.jpg',
+            titleEn: 'Illuminated Classical Villa Facade',
+            titleAr: 'واجهة فيلا كلاسيكية مضاءة ليلاً',
+            descEn: 'Full-scope classical stonework facade featuring double-height columns, arched central rotunda, pediments, and architectural night lighting.',
+            descAr: 'واجهة حجرية كلاسيكية متكاملة بأعمدة مزدوجة الارتفاع ومدخل مقوس وإضاءة ليلية معمارية.'
+          },
+          {
+            img: 'images/facade-2.jpg',
+            titleEn: 'Grand Stone Entrance & Marble Steps',
+            titleAr: 'مدخل حجري كلاسيكي ودرج رخامي',
+            descEn: 'Precision-carved classical entrance surround with square pilasters, cornice entablature, and dark granite/marble steps.',
+            descAr: 'إطار مدخل كلاسيكي منحوت بدقة مع أعمدة مربعة وتيجان ودرج خارجي من الرخام الداكن.'
+          },
+          {
+            img: 'images/facade-3.jpg',
+            titleEn: 'Structural Stone Cladding Execution',
+            titleAr: 'تنفيذ أعمال تكسية الحجر الإنشائي',
+            descEn: 'Active site scaffolding and precision exterior stonework installation with strict safety and alignment control.',
+            descAr: 'أعمال السقالات الميدانية وتثبيت الحجر الخارجي بدقة هندسية والتزام بمعايير السلامة.'
+          },
+          {
+            img: 'images/facade-4.jpg',
+            titleEn: 'Classical Entrance Portico Construction',
+            titleAr: 'إنشاء مظلة ومدخل أعمدة كلاسيكية',
+            descEn: 'Structural concrete and stonework portico columns engineered to frame the main villa drop-off entrance.',
+            descAr: 'أعمدة خرسانية وحجرية لمدخل الفيلا الرئيسي بتفاصيل معمارية متقنة.'
+          },
+          {
+            img: 'images/facade-5.jpg',
+            titleEn: 'Completed Villa & Perimeter Wall Lighting',
+            titleAr: 'واجهة فيلا وسور خارجي مكتمل الإضاءة',
+            descEn: 'Finished residential exterior and perimeter boundary wall with coordinated linear LED and architectural uplighting.',
+            descAr: 'تشطيب نهائي لواجهة فيلا وسور خارجي مع تنسيق الإضاءة الخطية وإضاءة الواجهات.'
+          }
+        ]
+      },
+      {
+        id: 'infrastructure',
+        serviceGroup: 'service02',
+        serviceOption: 'Infrastructure',
+        kickerEn: 'SERVICE 02',
+        kickerAr: 'الخدمة 02',
+        titleEn: 'Infrastructure',
+        titleAr: 'مشاريع البنية التحتية',
+        descEn: 'The groundwork that holds everything else up. From asphalt paving and road works to precast drainage and utility installations, we build the infrastructure that keeps communities and sites running.',
+        descAr: 'الأساس الذي يقوم عليه كل شيء. من أعمال السفلتة ورصف الطرق إلى شبكات الصرف مسبقة الصب وتمديدات المرافق، نبني البنية التحتية التي تضمن كفاءة المجتمعات والمواقع.',
+        projects: [
+          {
+            img: 'images/infrastructure-1.jpg',
+            titleEn: 'Compound Internal Road Asphalt Paving',
+            titleAr: 'سفلتة الطرق الداخلية للمجمعات',
+            descEn: 'Smooth hot-mix asphalt paving and painted kerbstone alignment across newly developed residential compounds.',
+            descAr: 'رصف الأسفلت الساخن وتنفيذ البردورات بدقة داخل المجمعات السكنية الجديدة.'
+          },
+          {
+            img: 'images/infrastructure-2.jpg',
+            titleEn: 'Heavy Compaction & Road Works',
+            titleAr: 'أعمال الدمك الثقيل ورصف الطرق',
+            descEn: 'Pneumatic roller compaction and surface grading ensuring long-term load durability and drainage slope accuracy.',
+            descAr: 'دمك الطبقات الأسفلتية بالمداحل الثقيلة وضبط الميول لضمان المتانة وتصريف المياه.'
+          },
+          {
+            img: 'images/infrastructure-3.jpg',
+            titleEn: 'Finished Site Roadways & Access Lanes',
+            titleAr: 'طرق وممرات مواقع مكتملة التشطيب',
+            descEn: 'Completed wide-span asphalt surface linking residential plots, boundary walls, and utility access points.',
+            descAr: 'تجهيز وتسليم مسطحات الأسفلت والممرات الرابطة بين الوحدات السكنية والمرافق.'
+          },
+          {
+            img: 'images/infrastructure-4.jpg',
+            titleEn: 'Asphalt Saw-Cutting & Utility Access',
+            titleAr: 'قص الأسفلت وتمديدات المرافق',
+            descEn: 'Precision road saw-cutting and excavation for underground service connections and municipal utility tie-ins.',
+            descAr: 'أعمال القص الدقيق للأسفلت والحفر لتوصيلات المرافق الأرضية والخدمات.'
+          },
+          {
+            img: 'images/infrastructure-5.jpg',
+            titleEn: 'Precast Concrete Manhole Rings',
+            titleAr: 'حلقات غرف التفتيش الخرسانية مسبقة الصب',
+            descEn: 'Heavy-duty reinforced precast concrete rings supplied and staged for stormwater and foul drainage networks.',
+            descAr: 'توريد وتجهيز حلقات غرف التفتيش الخرسانية المسلحة لشبكات الصرف وتصريف الأمطار.'
+          },
+          {
+            img: 'images/infrastructure-6.jpg',
+            titleEn: 'Underground Drainage & Attenuation Tanks',
+            titleAr: 'خزانات التصريف وغرف الصرف الأرضية',
+            descEn: 'Installation of wrapped precast drainage chambers and modular underground stormwater attenuation crates.',
+            descAr: 'تركيب غرف الصرف المعزولة وخزانات تجميع وتصريف مياه الأمطار تحت الأرض.'
+          }
+        ]
+      },
+      {
+        id: 'steel',
+        serviceGroup: 'service03',
+        serviceOption: 'Warehouse Steel Structures',
+        kickerEn: 'SERVICE 03',
+        kickerAr: 'الخدمة 03',
+        titleEn: 'Steel Structures & Shading Solutions — Warehouse Steel Structures',
+        titleAr: 'الهياكل المعدنية وحلول التظليل — هياكل المستودعات',
+        descEn: 'Engineered to span, built to shade. From warehouse steel frames and mezzanine floors to custom-fabricated parking shades and canopies, we deliver structural and shading solutions for residential, commercial, and industrial sites.',
+        descAr: 'مهندسة للبحور الواسعة ومصممة للحماية. من هياكل المستودعات الفولاذية وأسقف الميزانين إلى مظلات السيارات المخصصة، نقدم حلولاً إنشائية وتظليلية للمواقع السكنية والتجارية والصناعية.',
+        projects: [
+          {
+            img: 'images/steel-1.jpg',
+            titleEn: 'Warehouse Steel Portal Frame & Fire MEP',
+            titleAr: 'هيكل فولاذي لمستودع وشبكة الحريق',
+            descEn: 'Wide-span structural I-beam portal frames with X-bracing, insulated sandwich panels, and red overhead firefighting piping.',
+            descAr: 'هياكل فولاذية واسعة البحور مع ألواح الساندوتش بانل المعزولة وتنسيق شبكات إطفاء الحريق.'
+          },
+          {
+            img: 'images/steel-2.jpg',
+            titleEn: 'Galvanized Steel Mezzanine Decking',
+            titleAr: 'أسقف ميزانين معدنية مجلفنة',
+            descEn: 'Corrugated galvanized steel deck flooring with structural guardrails and MEP conduit preparation for industrial logistics.',
+            descAr: 'تركيب ألواح الصاج المجلفن المموج مع حواجز السلامة وتأسيس التمديدات للمستودعات.'
+          },
+          {
+            img: 'images/steel-3.jpg',
+            titleEn: 'Steel Mezzanine & Office Enclosure Build',
+            titleAr: 'ميزانين فولاذي وتنفيذ مكاتب داخلية',
+            descEn: 'Multi-level steel-supported concrete mezzanine slab integrated with elevated warehouse office partitions.',
+            descAr: 'إنشاء طابق ميزانين مدعوم بأعمدة فولاذية مع قواطع مكاتب علوية متكاملة داخل المستودع.'
+          }
+        ]
+      },
+      {
+        id: 'shades',
+        serviceGroup: 'service03',
+        serviceOption: 'Parking Shades & Canopies',
+        kickerEn: 'SERVICE 03 (CONTINUED)',
+        kickerAr: 'الخدمة 03 (تابع)',
+        titleEn: 'Parking Shades & Canopies',
+        titleAr: 'مظلات السيارات والهياكل المشدودة',
+        descEn: 'Custom steel and tensile-fabric carport structures — fabricated and installed for villas and residential compounds across Qatar.',
+        descAr: 'هياكل مظلات سيارات مخصصة من الحديد والأقمشة المشدودة — يتم تصنيعها وتركيبها للفلل والمجمعات السكنية في جميع أنحاء قطر.',
+        projects: [
+          {
+            img: 'images/shades-1.jpg',
+            titleEn: 'Arched Tensile-Fabric Carport Canopy',
+            titleAr: 'مظلة سيارات مقوسة بقماش شد معماري',
+            descEn: 'Heavy black structural steel columns with decorative laser-cut side trusses and UV-resistant architectural tensile membrane.',
+            descAr: 'أعمدة فولاذية سوداء ثقيلة مع زخارف معدنية مقصوصة بالليزر وغشاء شد معماري مقاوم للشمس.'
+          },
+          {
+            img: 'images/shades-2.jpg',
+            titleEn: 'Cantilever Villa Tensile Parking Shade',
+            titleAr: 'مظلة سيارات كابولية للفلل',
+            descEn: 'Clean wall-adjacent cantilever steel shading system with high-tension beige fabric tailored for Qatari residential plots.',
+            descAr: 'مظلة كابولية جانبية بقماش شد عالي التحمل مصممة خصيصاً لمواقف الفلل السكنية في قطر.'
+          },
+          {
+            img: 'images/shades-3.jpg',
+            titleEn: 'Curved Compound Multi-Bay Shade',
+            titleAr: 'مظلة مقوسة متعددة المواقف',
+            descEn: 'Continuous curved structural canopy with ribbed soffit cladding built for street-side and compound vehicle protection.',
+            descAr: 'مظلة مقوسة متصلة بتكسية سفلية مضلعة لحماية المركبات أمام الفلل والمجمعات.'
+          },
+          {
+            img: 'images/shades-4.jpg',
+            titleEn: 'White Powder-Coated Ribbed Carport',
+            titleAr: 'مظلة سيارات فولاذية بيضاء مضلعة',
+            descEn: 'Curved white powder-coated steel frame with insulated ribbed roof panels integrated cleanly along the villa boundary.',
+            descAr: 'هيكل فولاذي مطلي باللون الأبيض مع ألواح سقف معزولة متكاملة مع سور الفيلا.'
+          },
+          {
+            img: 'images/shades-5.jpg',
+            titleEn: 'Modern Wood-Soffit Structural Canopy',
+            titleAr: 'مظلة حديثة بتكسية سفلية خشبية',
+            descEn: 'Wide-span portal steel carport featuring dark wood-tone insulated soffit ceiling and transom architectural detailing.',
+            descAr: 'مظلة سيارات واسعة البحور بسقف سفلي معزول بدرجة الخشب الداكن وتفاصيل معمارية عصرية.'
+          },
+          {
+            img: 'images/shades-6.jpg',
+            titleEn: 'Custom Dark-Frame Courtyard Shade',
+            titleAr: 'مظلة فناء بإطار معدني داكن مخصص',
+            descEn: 'Precision-welded dark steel courtyard canopy with decorative corner brackets and smooth light-toned underside finishing.',
+            descAr: 'مظلة فناء من الحديد الداكن الملحوم بدقة مع زوايا زخرفية وتشطيب سفلي أنيق.'
+          }
+        ]
+      }
+    ];
+
+    const i18n = {
+      en: {
+        navAbout: 'About',
+        navVision: 'Vision & Mission',
+        navServices: 'Services',
+        navProjects: 'Projects',
+        navCredentials: 'Credentials',
+        navContact: 'Contact',
+        navCta: 'Request Quote',
+        heroKicker: 'COMPANY PROFILE',
+        heroLead: 'Construction & contracting across residential, infrastructure, and industrial sectors — built on precision, structural integrity, and on-time delivery.',
+        heroBtnServices: 'Explore Our Projects',
+        whoWeAreKicker: 'WHO WE ARE',
+        aboutHeading: 'About ORIN Construction',
+        aboutPara1: 'ORIN Construction is a Doha-based construction and contracting company, established in 2026 and registered under CR 251318. We deliver projects across residential, infrastructure, and industrial sectors throughout Qatar, combining hands-on site execution with an eye for finishing detail.',
+        aboutPara2: 'From villa interiors and fit-outs to civil infrastructure and structural steel, our teams manage every stage of the build — structural work, MEP coordination, finishing, and handover — so clients deal with one accountable partner from start to end.',
+        statFounded: 'YEAR FOUNDED',
+        statDoha: 'Doha',
+        statHq: 'HEADQUARTERS',
+        statCr: 'CR NUMBER',
+        whatWeDoKicker: 'WHAT WE DO',
+        ourServicesHeading: 'Our Services',
+        cardService01: 'Residential & Fit-Out',
+        cardService02: 'Infrastructure',
+        cardService03: 'Steel Structures & Shading',
+        purposeKicker: 'OUR PURPOSE',
+        visionMissionHeading: 'Vision & Mission',
+        visionKicker: 'VISION',
+        visionText: 'To become a trusted and distinguished construction company in the region, recognized for the precision, integrity, and craftsmanship we bring to every project, from villa interiors to civil infrastructure.',
+        missionKicker: 'MISSION',
+        missionText: 'At ORIN Construction, our mission is to deliver high quality construction and civil engineering solutions through professional execution, disciplined project management, and a commitment to safety, quality, and client satisfaction. We strive to build lasting relationships and create sustainable value through every project we undertake.',
+        galleryKicker: 'PROJECT SHOWCASE',
+        galleryHeading: 'Services & Executed Works',
+        tabAll: 'All Services',
+        tabRes: '01 Residential & Fit-Out',
+        tabInfra: '02 Infrastructure',
+        tabSteel: '03 Steel Structures & Shading',
+        viewDetails: 'View Photo',
+        credKicker: 'CREDENTIALS',
+        credIconPrompt: 'Click an official document icon below to view',
+        crCardTitle: 'Commercial Registration',
+        estCardTitle: 'Establishment Card',
+        docClickToView: 'Click to view',
+        contactKicker: 'GET IN TOUCH',
+        contactHeading: "Let's Build Something Together",
+        contactLead: 'Reach out to our Doha contracting & engineering team for villa fit-outs, facades, civil infrastructure, or steel structures across Qatar.',
+        contactPhoneLabel: 'Phone & WhatsApp',
+        waBtn: 'WhatsApp',
+        contactEmailLabel: 'Official Email',
+        copyBtn: 'Copy Email',
+        contactLocLabel: 'Headquarters',
+        contactLocVal: 'Doha, State of Qatar | CR 251318',
+        contactAddrSub: 'Zone 24, Street 950, Building 58',
+        formHeading: 'Request a Quote / Project Inquiry',
+        formSub: 'Fill in your project details below — your request is emailed directly to our engineering team.',
+        lblName: 'Full Name / Company *',
+        lblPhone: 'Phone / WhatsApp *',
+        lblEmail: 'Email Address *',
+        lblService: 'Service Category *',
+        lblDetails: 'Project Details *',
+        optRes: 'Residential & Fit-Out',
+        optFacade: 'Facades',
+        optInfra: 'Infrastructure',
+        optSteel: 'Warehouse Steel Structures',
+        optShades: 'Parking Shades & Canopies',
+        btnSubmit: 'Submit Inquiry',
+        btnSending: 'Sending...',
+        successHeading: 'Thank you! Your inquiry has been emailed to ORIN Construction.',
+        fallbackHeading: 'Ready to send your inquiry!',
+        sendViaWa: 'Also Send via WhatsApp',
+        sendViaEmailApp: 'Open Email App',
+        lbClose: 'Close',
+        lbRequest: 'Request Similar Project',
+        toastCopied: 'Email copied to clipboard!',
+        toastEmailSent: 'Your inquiry has been sent directly to our email!'
+      },
+      ar: {
+        navAbout: 'من نحن',
+        navVision: 'الرؤية والرسالة',
+        navServices: 'خدماتنا',
+        navProjects: 'المشاريع',
+        navCredentials: 'الاعتمادات الرسمية',
+        navContact: 'تواصل معنا',
+        navCta: 'اطلب عرض سعر',
+        heroKicker: 'الملف التعريفي للشركة',
+        heroLead: 'أعمال الإنشاءات والمقاولات عبر القطاعات السكنية والبنية التحتية والصناعية — مبنية على الدقة والمتانة الإنشائية والالتزام بمواعيد التسليم.',
+        heroBtnServices: 'استعرض مشاريعنا',
+        whoWeAreKicker: 'من نحن',
+        aboutHeading: 'نبذة عن أورين للإنشاءات',
+        aboutPara1: 'أورين للإنشاءات هي شركة إنشاءات ومقاولات مقرها الدوحة، تأسست عام 2026 ومسجلة تحت سجل تجاري رقم 251318. ننفذ المشاريع عبر القطاعات السكنية والبنية التحتية والصناعية في جميع أنحاء قطر، جامعين بين التنفيذ الميداني الدقيق والاهتمام بأدق تفاصيل التشطيب.',
+        aboutPara2: 'من التشطيبات الداخلية للفلل إلى البنية التحتية المدنية والهياكل الفولاذية، تدير فرقنا كل مرحلة من مراحل البناء — الأعمال الإنشائية، تنسيق الأعمال الكهروميكانيكية، التشطيب، والتسليم — ليتعامل العملاء مع شريك واحد مسؤول من البداية حتى النهاية.',
+        statFounded: 'سنة التأسيس',
+        statDoha: 'الدوحة',
+        statHq: 'المقر الرئيسي',
+        statCr: 'رقم السجل التجاري',
+        whatWeDoKicker: 'ماذا نقدم',
+        ourServicesHeading: 'خدماتنا',
+        cardService01: 'المشاريع السكنية والتشطيبات',
+        cardService02: 'البنية التحتية',
+        cardService03: 'الهياكل المعدنية والمظلات',
+        purposeKicker: 'هدفنا',
+        visionMissionHeading: 'الرؤية والرسالة',
+        visionKicker: 'الرؤية',
+        visionText: 'أن نصبح شركة إنشاءات موثوقة ومتميزة في المنطقة، معروفة بالدقة والنزاهة والحرفية التي نقدمها في كل مشروع، بدءاً من التشطيبات الداخلية للفلل وصولاً إلى مشاريع البنية التحتية المدنية.',
+        missionKicker: 'الرسالة',
+        missionText: 'تتمثل رسالتنا في أورين للإنشاءات في تقديم حلول بناء وهندسة مدنية عالية الجودة من خلال التنفيذ الاحترافي، وإدارة المشاريع المنضبطة، والالتزام بالسلامة والجودة ورضا العملاء. نسعى لبناء علاقات دائمة وخلق قيمة مستدامة من خلال كل مشروع ننفذه.',
+        galleryKicker: 'معرض الأعمال',
+        galleryHeading: 'الخدمات والمشاريع المنفذة',
+        tabAll: 'جميع الخدمات',
+        tabRes: '01 السكني والتشطيبات',
+        tabInfra: '02 البنية التحتية',
+        tabSteel: '03 الهياكل المعدنية والمظلات',
+        viewDetails: 'تكبير الصورة',
+        credKicker: 'الاعتمادات الرسمية',
+        credIconPrompt: 'اضغط على أي وثيقة رسمية أدناه لعرضها',
+        crCardTitle: 'السجل التجاري (Commercial Registration)',
+        estCardTitle: 'قيد المنشأة (Establishment Card)',
+        docClickToView: 'اضغط للعرض',
+        contactKicker: 'تواصل معنا',
+        contactHeading: 'لنبني مشروعك القادم معاً',
+        contactLead: 'تواصل مع فريق المقاولات والهندسة في الدوحة لتشطيبات الفلل، الواجهات، البنية التحتية، أو الهياكل المعدنية في قطر.',
+        contactPhoneLabel: 'الهاتف والواتساب',
+        waBtn: 'واتساب',
+        contactEmailLabel: 'البريد الإلكتروني الرسمي',
+        copyBtn: 'نسخ البريد',
+        contactLocLabel: 'المقر الرئيسي',
+        contactLocVal: 'الدوحة، دولة قطر | سجل تجاري 251318',
+        contactAddrSub: 'المنطقة 24، الشارع 950، المبنى 58',
+        formHeading: 'اطلب عرض سعر / استفسار مشروع',
+        formSub: 'أدخل تفاصيل مشروعك أدناه وسيتواصل معك فريقنا الهندسي مباشرة عبر البريد الإلكتروني.',
+        lblName: 'الاسم الكامل / الشركة *',
+        lblPhone: 'رقم الجوال / الواتساب *',
+        lblEmail: 'البريد الإلكتروني *',
+        lblService: 'فئة الخدمة *',
+        lblDetails: 'تفاصيل المشروع *',
+        optRes: 'المشاريع السكنية والتشطيبات',
+        optFacade: 'الواجهات المعمارية',
+        optInfra: 'البنية التحتية',
+        optSteel: 'هياكل المستودعات المعدنية',
+        optShades: 'مظلات السيارات والهياكل المشدودة',
+        btnSubmit: 'إرسال الطلب',
+        btnSending: 'جاري الإرسال...',
+        successHeading: 'شكراً لك! تم إرسال طلبك مباشرة إلى بريد أورين للإنشاءات.',
+        fallbackHeading: 'طلبك جاهز للإرسال!',
+        sendViaWa: 'إرسال نسخة عبر واتساب أيضاً',
+        sendViaEmailApp: 'فتح تطبيق البريد الإلكتروني',
+        lbClose: 'إغلاق',
+        lbRequest: 'اطلب مشروعاً مماثلاً',
+        toastCopied: 'تم نسخ البريد الإلكتروني!',
+        toastEmailSent: 'تم إرسال طلبك بنجاح إلى البريد الإلكتروني!'
+      }
+    };
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      if (!toast || !toastText) return;
+      toastText.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3600);
+    }
+
+    function renderGallery() {
+      const container = document.getElementById('servicesGalleryContainer');
+      if (!container) return;
+
+      const filteredGroups = activeFilter === 'all'
+        ? serviceGroups
+        : serviceGroups.filter(g => g.serviceGroup === activeFilter);
+
+      container.innerHTML = filteredGroups.map(group => {
+        const kicker = currentLang === 'en' ? group.kickerEn : group.kickerAr;
+        const title = currentLang === 'en' ? group.titleEn : group.titleAr;
+        const desc = currentLang === 'en' ? group.descEn : group.descAr;
+        const viewLabel = i18n[currentLang].viewDetails;
+
+        const cardsHtml = group.projects.map((proj, idx) => {
+          const pTitle = currentLang === 'en' ? proj.titleEn : proj.titleAr;
+          const pDesc = currentLang === 'en' ? proj.descEn : proj.descAr;
+          const fallbackUrl = getFallbackImg(proj.titleEn);
+
+          return `
+            <div onclick="openLightbox('${group.id}', ${idx})" class="group cursor-pointer bg-white rounded-xl border border-orinBorder overflow-hidden shadow-sm hover:shadow-xl hover:border-orinOrange/50 transition-all duration-300 flex flex-col">
+              <div class="relative aspect-[16/10] bg-orinNavy overflow-hidden">
+                <img
+                  src="${proj.img}"
+                  alt="${pTitle}"
+                  loading="lazy"
+                  onerror="this.onerror=null;this.src='${fallbackUrl}';"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-orinNavy/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-4">
+                  <span class="text-xs font-bold text-white bg-orinOrange px-3 py-1.5 rounded-md">${viewLabel}</span>
+                </div>
+              </div>
+              <div class="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <h4 class="font-display font-bold text-base text-orinNavy group-hover:text-orinOrange transition-colors mb-1.5">${pTitle}</h4>
+                  <p class="text-xs sm:text-sm text-orinSlate leading-relaxed">${pDesc}</p>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <div class="bg-white rounded-2xl border border-orinBorder p-6 sm:p-8 shadow-sm">
+            <div class="max-w-3xl mb-7">
+              <span class="block text-xs font-bold tracking-[0.24em] uppercase text-orinOrange mb-2">${kicker}</span>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-orinNavy mb-3">${title}</h3>
+              <p class="text-sm sm:text-base text-orinSlate leading-relaxed">${desc}</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${cardsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function setFilter(filterKey) {
+      activeFilter = filterKey;
+      document.querySelectorAll('.filter-tab').forEach(btn => {
+        if (btn.dataset.filter === filterKey) {
+          btn.className = 'filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-orinOrange text-white shadow-sm';
+        } else {
+          btn.className = 'filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-orinNavy border border-orinBorder hover:border-orinNavy';
+        }
+      });
+      renderGallery();
+    }
+
+    function jumpToService(filterKey) {
+      setFilter(filterKey);
+      const target = document.getElementById('projects');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openLightbox(groupId, projIdx) {
+      const group = serviceGroups.find(g => g.id === groupId);
+      if (!group || !group.projects[projIdx]) return;
+      const proj = group.projects[projIdx];
+
+      selectedProjectService = group.serviceOption;
+
+      const lbDialog = document.getElementById('lbDialog');
+      const lbMedia = document.getElementById('lbMediaContainer');
+      const lbImg = document.getElementById('lbImage');
+      const lbFallback = document.getElementById('lbDocFallback');
+      const lbRequestBtn = document.getElementById('lbRequestBtn');
+      const fallbackUrl = getFallbackImg(proj.titleEn);
+
+      lbDialog.className = 'bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-orinBorder max-h-[92vh] flex flex-col';
+      lbMedia.className = 'relative bg-orinNavy aspect-[16/10] max-h-[460px] w-full overflow-hidden flex items-center justify-center';
+      lbImg.className = 'w-full h-full object-contain bg-orinNavy';
+      lbImg.classList.remove('hidden');
+      lbFallback.classList.add('hidden');
+
+      lbImg.onerror = function () {
+        this.onerror = null;
+        this.src = fallbackUrl;
+      };
+      lbImg.src = proj.img;
+      lbImg.alt = currentLang === 'en' ? proj.titleEn : proj.titleAr;
+
+      if (lbRequestBtn) lbRequestBtn.classList.remove('hidden');
+
+      document.getElementById('lbKicker').textContent = currentLang === 'en' ? group.kickerEn : group.kickerAr;
+      document.getElementById('lbTitle').textContent = currentLang === 'en' ? proj.titleEn : proj.titleAr;
+      document.getElementById('lbDesc').textContent = currentLang === 'en' ? proj.descEn : proj.descAr;
+
+      document.getElementById('lightboxModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openDocLightbox(docKey) {
+      const src = credentialDocs[docKey];
+      if (!src) return;
+
+      const lbDialog = document.getElementById('lbDialog');
+      const lbMedia = document.getElementById('lbMediaContainer');
+      const lbImg = document.getElementById('lbImage');
+      const lbFallback = document.getElementById('lbDocFallback');
+      const lbRequestBtn = document.getElementById('lbRequestBtn');
+
+      if (lbRequestBtn) lbRequestBtn.classList.add('hidden');
+
+      const isCr = docKey === 'cr';
+      lbDialog.className = `bg-white rounded-2xl ${isCr ? 'max-w-5xl' : 'max-w-2xl'} w-full overflow-hidden shadow-2xl border border-orinBorder max-h-[92vh] flex flex-col`;
+      lbMedia.className = 'relative bg-orinSurface max-h-[70vh] w-full overflow-auto flex items-center justify-center p-3 sm:p-5';
+      lbImg.className = 'max-w-full max-h-[65vh] w-auto h-auto object-contain rounded-lg shadow-sm border border-orinBorder bg-white';
+
+      lbImg.classList.remove('hidden');
+      lbFallback.classList.add('hidden');
+
+      lbImg.onerror = function () {
+        this.onerror = null;
+        lbImg.classList.add('hidden');
+        lbFallback.classList.remove('hidden');
+        lbFallback.innerHTML = isCr ? `
+          <div class="bg-white rounded-xl border border-orinBorder p-6 max-w-2xl mx-auto shadow-sm">
+            <div class="flex items-center justify-between border-b border-orinBorder pb-4 mb-4">
+              <div>
+                <div class="text-xs font-bold tracking-wider uppercase text-orinOrange">Ministry of Commerce &amp; Industry • State of Qatar</div>
+                <div class="font-display font-bold text-lg text-orinNavy mt-0.5">Commercial Registration (C.R. 251318)</div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Active</span>
+            </div>
+            <dl class="divide-y divide-orinBorder text-sm">
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Commercial Name</dt><dd class="font-bold text-orinNavy">Orin for Construction (أورين للإنشاءات)</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Legal Form</dt><dd class="font-semibold text-orinNavy">W.L.L.</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">C.R. Number</dt><dd class="font-mono font-bold text-orinOrange">251318</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Validity</dt><dd class="font-semibold text-orinNavy" dir="ltr">12/09/2026 — 12/09/2027</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Activity Code</dt><dd class="font-mono font-bold text-orinNavy">410012</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Activity</dt><dd class="font-semibold text-orinNavy text-end">Construction of all types of residential buildings</dd></div>
+            </dl>
+          </div>
+        ` : `
+          <div class="bg-white rounded-xl border border-orinBorder p-6 max-w-xl mx-auto shadow-sm">
+            <div class="flex items-center justify-between border-b border-orinBorder pb-4 mb-4">
+              <div>
+                <div class="text-xs font-bold tracking-wider uppercase text-orinOrange">Ministry of Interior • State of Qatar</div>
+                <div class="font-display font-bold text-lg text-orinNavy mt-0.5">Establishment Card (17-3241-09)</div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Verified</span>
+            </div>
+            <dl class="divide-y divide-orinBorder text-sm">
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Establishment Name</dt><dd class="font-bold text-orinNavy">ORIN FOR CONSTRUCTION (أورين للإنشاءات)</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Establishment No.</dt><dd class="font-mono font-bold text-orinOrange" dir="ltr">17-3241-09</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Commercial License</dt><dd class="font-mono font-bold text-orinNavy">341079</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Validity</dt><dd class="font-semibold text-orinNavy" dir="ltr">12/09/2026 — 12/09/2027</dd></div>
+              <div class="py-2.5 flex justify-between gap-4"><dt class="text-orinSlate">Address</dt><dd class="font-semibold text-orinNavy text-end">Zone 24, Street 950, Building 58, Doha, Qatar</dd></div>
+            </dl>
+          </div>
+        `;
+      };
+
+      lbImg.src = src;
+
+      const docMeta = isCr ? {
+        kicker: currentLang === 'ar' ? 'وزارة التجارة والصناعة — دولة قطر' : 'MINISTRY OF COMMERCE & INDUSTRY — STATE OF QATAR',
+        title: currentLang === 'ar' ? 'السجل التجاري — Commercial Registration (251318)' : 'Commercial Registration (C.R. No. 251318)',
+        desc: currentLang === 'ar' ? 'أورين للإنشاءات ذ.م.م — سجل تجاري نشط وعضوية غرفة تجارة وصناعة قطر.' : 'Orin for Construction W.L.L. — Active Commercial Registration & Qatar Chamber Member.'
+      } : {
+        kicker: currentLang === 'ar' ? 'وزارة الداخلية — الإدارة العامة للجوازات' : 'MINISTRY OF INTERIOR — GENERAL DIRECTORATE OF PASSPORTS',
+        title: currentLang === 'ar' ? 'قيد المنشأة — Establishment Card (17-3241-09)' : 'Establishment Card (No. 17-3241-09)',
+        desc: currentLang === 'ar' ? 'بطاقة قيد المنشأة الرسمية الصادرة عن وزارة الداخلية في دولة قطر.' : 'Official Establishment Card issued by the Ministry of Interior, State of Qatar.'
+      };
+
+      document.getElementById('lbKicker').textContent = docMeta.kicker;
+      document.getElementById('lbTitle').textContent = docMeta.title;
+      document.getElementById('lbDesc').textContent = docMeta.desc;
+
+      document.getElementById('lightboxModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function closeLightboxBackdrop(e) {
+      if (e.target.id === 'lightboxModal') closeLightbox();
+    }
+
+    function requestSimilarProject() {
+      closeLightbox();
+      const select = document.getElementById('qService');
+      if (selectedProjectService && select) {
+        select.value = selectedProjectService;
+      }
+      const contactSection = document.getElementById('contact');
+      if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
+      const nameInput = document.getElementById('qName');
+      if (nameInput) nameInput.focus();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      const html = document.documentElement;
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      document.getElementById('langLabel').textContent = currentLang === 'en' ? 'العربية' : 'English';
+      document.getElementById('langLabelMobile').textContent = currentLang === 'en' ? 'عربي' : 'EN';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[currentLang][key]) {
+          el.textContent = i18n[currentLang][key];
+        }
+      });
+
+      renderGallery();
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobileMenu').classList.add('hidden');
+    }
+
+    function copyEmail() {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(COMPANY_EMAIL).then(() => {
+            showToast(i18n[currentLang].toastCopied);
+          }).catch(() => fallbackCopyEmail());
+        } else {
+          fallbackCopyEmail();
+        }
+      } catch (err) {
+        fallbackCopyEmail();
+      }
+    }
+
+    function fallbackCopyEmail() {
+      try {
+        const input = document.createElement('input');
+        input.value = COMPANY_EMAIL;
+        document.body.appendChild(input);
+        input.select();
+        document.execCommand('copy');
+        document.body.removeChild(input);
+        showToast(i18n[currentLang].toastCopied);
+      } catch (err) {
+        console.error('copyEmail error:', err);
+      }
+    }
+
+    async function handleFormSubmit(e) {
+      e.preventDefault();
+
+      const honey = document.getElementById('qHoney');
+      if (honey && honey.value.trim() !== '') return;
+
+      const name = document.getElementById('qName').value.trim();
+      const phone = document.getElementById('qPhone').value.trim();
+      const email = document.getElementById('qEmail').value.trim();
+      const service = document.getElementById('qService').value;
+      const details = document.getElementById('qDetails').value.trim();
+
+      const submitBtn = document.getElementById('submitBtn');
+      const submitSpinner = document.getElementById('submitSpinner');
+      const submitBtnText = document.getElementById('submitBtnText');
+      const successBox = document.getElementById('formSuccess');
+      const successHeadingEl = document.getElementById('successHeadingEl');
+      const successMsg = document.getElementById('successMsg');
+      const waDirectSend = document.getElementById('waDirectSend');
+      const mailtoFallbackLink = document.getElementById('mailtoFallbackLink');
+
+      const rawSummary = `Hello ORIN Construction,\n\nName / Company: ${name}\nPhone / WhatsApp: ${phone}\nEmail: ${email}\nService Category: ${service}\nProject Details:\n${details}`;
+      waDirectSend.href = `https://wa.me/97470030311?text=${encodeURIComponent(rawSummary)}`;
+      mailtoFallbackLink.href = `mailto:${COMPANY_EMAIL}?subject=${encodeURIComponent(`New Project Inquiry — ${service} (${name})`)}&body=${encodeURIComponent(rawSummary)}`;
+
+      submitBtn.disabled = true;
+      submitSpinner.classList.remove('hidden');
+      submitBtnText.textContent = i18n[currentLang].btnSending;
+      successBox.classList.add('hidden');
+      mailtoFallbackLink.classList.add('hidden');
+
+      try {
+        if (window.location.protocol === 'file:') {
+          throw new Error('LOCAL_FILE_PREVIEW');
+        }
+
+        const response = await fetch(FORMSUBMIT_ENDPOINT, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: `ORIN Website Inquiry — ${service} (${name})`,
+            _template: 'table',
+            _captcha: 'false',
+            'Full Name / Company': name,
+            'Phone / WhatsApp': phone,
+            'Client Email': email,
+            'Service Category': service,
+            'Project Details': details
+          })
+        });
+
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok || data.success === 'false' || data.success === false) {
+          throw new Error(data.message || 'SEND_FAILED');
+        }
+
+        successHeadingEl.textContent = i18n[currentLang].successHeading;
+        successMsg.textContent = currentLang === 'en'
+          ? `Thank you, ${name}. Your inquiry for "${service}" has been delivered straight to ${COMPANY_EMAIL}. Our Doha team will respond shortly.`
+          : `شكراً لك يا ${name}. تم إرسال طلبك بخصوص "${service}" مباشرة إلى بريدنا (${COMPANY_EMAIL}). سيتواصل معك فريقنا في الدوحة قريباً.`;
+
+        successBox.classList.remove('hidden');
+        document.getElementById('quoteForm').reset();
+        showToast(i18n[currentLang].toastEmailSent);
+      } catch (err) {
+        console.warn('Direct email delivery fallback triggered:', err);
+        successHeadingEl.textContent = i18n[currentLang].fallbackHeading;
+
+        if (err && err.message === 'LOCAL_FILE_PREVIEW') {
+          successMsg.textContent = currentLang === 'en'
+            ? 'Automatic email delivery activates once the site is hosted online (Vercel). Meanwhile, you can send this inquiry via Email App or WhatsApp below.'
+            : 'يتم إرسال الإيميل تلقائياً بمجرد رفع الموقع على Vercel. حالياً يمكنك إرسال الطلب عبر تطبيق البريد أو واتساب أدناه.';
+        } else {
+          successMsg.textContent = currentLang === 'en'
+            ? `Could not connect to the email relay right now. Please click "Open Email App" or "Send via WhatsApp" below so your inquiry reaches ${COMPANY_EMAIL} immediately.`
+            : `تعذر الاتصال بخدمة البريد حالياً. يمكنك الضغط على "فتح تطبيق البريد الإلكتروني" أو "واتساب" أدناه لإرسال طلبك فوراً.`;
+        }
+
+        mailtoFallbackLink.classList.remove('hidden');
+        successBox.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitSpinner.classList.add('hidden');
+        submitBtnText.textContent = i18n[currentLang].btnSubmit;
+      }
+    }
+
+    function initScrollReveal() {
+      const elements = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        elements.forEach(el => el.classList.add('visible'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.08 });
+
+      elements.forEach(el => observer.observe(el));
+    }
+
+    window.setFilter = setFilter;
+    window.jumpToService = jumpToService;
+    window.openLightbox = openLightbox;
+    window.openDocLightbox = openDocLightbox;
+    window.closeLightbox = closeLightbox;
+    window.closeLightboxBackdrop = closeLightboxBackdrop;
+    window.requestSimilarProject = requestSimilarProject;
+    window.toggleLanguage = toggleLanguage;
+    window.toggleMobileMenu = toggleMobileMenu;
+    window.closeMobileMenu = closeMobileMenu;
+    window.copyEmail = copyEmail;
+    window.handleFormSubmit = handleFormSubmit;
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    function initApp() {
+      renderGallery();
+      initScrollReveal();
+    }
+
+    if (document.readyState === 'loading') {
+      window.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
 </body>
 </html>
