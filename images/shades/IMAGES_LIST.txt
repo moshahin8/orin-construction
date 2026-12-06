@@ -1,0 +1,10 @@
+Place the following image files inside this folder:
+--------------------------------------------------
+- shades-1.jpg
+- shades-2.jpg
+- shades-3.jpg
+- shades-4.jpg
+- shades-5.jpg
+- shades-6.jpg
+
+You can safely delete this text file after adding your images.

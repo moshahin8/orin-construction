@@ -1,0 +1,9 @@
+Place the following image files inside this folder:
+--------------------------------------------------
+- facade-1.jpg
+- facade-2.jpg
+- facade-3.jpg
+- facade-4.jpg
+- facade-5.jpg
+
+You can safely delete this text file after adding your images.

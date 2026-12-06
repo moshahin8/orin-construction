@@ -1,0 +1,10 @@
+Place the following image files inside this folder:
+--------------------------------------------------
+- infrastructure-1.jpg
+- infrastructure-2.jpg
+- infrastructure-3.jpg
+- infrastructure-4.jpg
+- infrastructure-5.jpg
+- infrastructure-6.jpg
+
+You can safely delete this text file after adding your images.

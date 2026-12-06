@@ -1,0 +1,7 @@
+Place the following image files inside this folder:
+--------------------------------------------------
+- steel-1.jpg
+- steel-2.jpg
+- steel-3.jpg
+
+You can safely delete this text file after adding your images.

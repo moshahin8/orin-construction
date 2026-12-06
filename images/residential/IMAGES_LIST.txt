@@ -1,0 +1,10 @@
+Place the following image files inside this folder:
+--------------------------------------------------
+- residential-1.jpg
+- residential-2.jpg
+- residential-3.jpg
+- residential-4.jpg
+- residential-5.jpg
+- residential-6.jpg
+
+You can safely delete this text file after adding your images.
